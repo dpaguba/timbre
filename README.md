@@ -8,6 +8,10 @@ document, fully **local** and fully **free**. Nothing is uploaded anywhere:
 transcription runs on your own machine with [faster-whisper](https://github.com/SYSTRAN/faster-whisper),
 and the app is only ever served on `localhost`.
 
+Voice messages can go to the Telegram bot [@GetTimbreBot](https://t.me/GetTimbreBot)
+instead. It runs the same engine on its own server and writes the same TXT, Markdown
+and DOCX files; its code is in [tg-timbre](https://github.com/dpaguba/tg-timbre).
+
 ![The main screen: a drop zone, the languages to expect, the model and the output format](.github/images/work.png)
 
 ## Features
